@@ -1,0 +1,15 @@
+{
+  "lastUpdated": "2026-06-08",
+  "shifts": [
+    {
+      "date": "2026-06-08",
+      "day": "Monday",
+      "schedule": [
+        { "name": "Amit Sharma", "shift": "Morning", "start": "06:00", "end": "14:00" },
+        { "name": "Priya Das", "shift": "Evening", "start": "14:00", "end": "22:00" },
+        { "name": "Rohan Verma", "shift": "Night", "start": "22:00", "end": "06:00" },
+        { "name": "Sneha Reddy", "shift": "Weekly Off", "start": "", "end": "" }
+      ]
+    }
+  ]
+}
