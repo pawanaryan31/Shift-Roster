@@ -1,0 +1,16 @@
+{
+  "lastUpdated": "2026-06-08",
+  "shifts": [
+    {
+      "date": "2026-06-08",
+      "day": "Monday",
+      "schedule": [
+        { "name": "Kunal (Asset)", "shift": "General Shift", "start": "09:00", "end": "18:00" },
+        { "name": "Nitesh Gharat", "shift": "Night Shift", "start": "17:00", "end": "02:00" },
+        { "name": "Nitish Rai", "shift": "Late Evening", "start": "17:00", "end": "02:00" },
+        { "name": "Manoj Kannan", "shift": "Evening Shift", "start": "16:00", "end": "01:00" },
+        { "name": "Saurabh Singh", "shift": "Weekly Off", "start": "", "end": "" }
+      ]
+    }
+  ]
+}
